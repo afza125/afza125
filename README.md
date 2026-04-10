@@ -1,16 +1,36 @@
-## Hi there 👋
+I'm a **beginner data scientist** passionate about turning data into useful insights and meaningful stories.  
+Currently learning the tools, techniques, and thinking that power modern data science.
 
-<!--
-**afza125/afza125** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+---
 
-Here are some ideas to get you started:
+## 🚀 What I’m Learning
+- 🐍 Python for data analysis and machine learning  
+- 📊 Pandas, NumPy, Matplotlib & Seaborn  
+- 🤖 Scikit-learn & basic ML algorithms  
+- 🧠 Statistics, probability, and data storytelling  
+- ☁️ Working with datasets using Jupyter Notebooks and GitHub  
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## 🧩 Projects in Progress
+- 🧮 Exploring open datasets from [Kaggle](https://www.kaggle.com)  
+- 🌦️ Simple weather data analysis project  
+- 🎬 Movie recommendation mini-project  
+- 📈 Visualization dashboards with Python  
+
+---
+
+## 🛠️ Tech Stack
+**Languages:** Python 
+**Tools:** Jupyter Notebook, Git, VS Code  
+**Libraries:** Pandas, NumPy, Matplotlib, Seaborn, Scikit-learn  
+
+---
+
+## 💬 Let’s Connect!
+I love connecting with other learners and data enthusiasts — collaboration always helps us grow faster!
+
+- 📫 Email: [qavihussain20@gmail.com]  
+---
+
+⭐️ *"Every dataset tells a story — I’m here to learn how to listen to it."*
